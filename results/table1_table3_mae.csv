@@ -1,0 +1,9 @@
+set,approach,nights,TST,fall-asleep,wake-up,awakenings
+val,7-night median,161,40.13,21.18,45.31,2.39
+val,KNN,161,40.96,22.87,49.92,2.92
+val,Boosted trees only,161,39.18,19.55,41.97,2.54
+val,Ours,161,34.04,19.29,36.12,2.53
+test,7-night median,163,40.31,29.19,44.27,2.74
+test,KNN,163,36.19,27.98,39.74,2.69
+test,Boosted trees only,163,34.83,27.44,34.71,2.45
+test,Ours,163,35.84,27.38,34.82,2.43

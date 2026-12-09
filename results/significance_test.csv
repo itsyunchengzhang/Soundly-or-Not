@@ -1,0 +1,9 @@
+target,ours minus,diff,ci_low,ci_high,p
+TST,KNN,-0.345,-2.84,1.777,0.68
+TST,7-night median,-4.468,-8.982,0.304,0.068
+fall-asleep,KNN,-0.605,-2.493,1.477,0.613
+fall-asleep,7-night median,-1.813,-4.675,0.874,0.176
+wake-up,KNN,-4.915,-8.412,-1.611,0.003
+wake-up,7-night median,-9.441,-14.454,-3.693,0.002
+awakenings,KNN,-0.257,-0.407,-0.083,0.004
+awakenings,7-night median,-0.303,-0.593,-0.063,0.015
