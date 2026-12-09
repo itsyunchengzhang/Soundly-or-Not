@@ -5,7 +5,7 @@ This card describes them; the code in this repository rebuilds the dataset from 
 
 ## Summary
 
-| | |
+| Item | Description |
 |---|---|
 | Task | Forecast tonight's main sleep at 22:00 local time: total sleep time, fall-asleep time, wake-up time, number of awakenings |
 | Unit | One row = one (participant, night) |
